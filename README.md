@@ -1,13 +1,17 @@
-# KARTARPRENEUR — Mockup Platform
+# KARTARPRENEUR — Pusat Demo & Dokumen
 
-Prototipe interaktif platform **KARTARPRENEUR** (Karang Taruna Surabaya): POS UKM, manajemen stok & pembelian, laporan harian/SPJ, dan dashboard pemantauan KATAR dengan serapan modal & deviasi.
+Satu URL sebagai pintu masuk ke seluruh materi program **KARTARPRENEUR** (Karang Taruna Surabaya): prototipe aplikasi, proposal, deck, dan lampiran rancangan.
 
-## Cara pakai
-Buka `index.html` di browser — tidak perlu server, tanpa dependensi eksternal.
+## Isi
+- `index.html` — halaman utama (landing / pusat navigasi)
+- `app.html` — prototipe aplikasi (POS UKM, stok, pembelian, SPJ, dashboard KATAR)
+- `proposal.pdf` — proposal program 27 halaman
+- `deck.pdf` — deck paparan 14 slide
+- Lampiran spreadsheet (anggaran simulatif, rubrik kurasi, timeline, dll.) tertaut ke versi interaktif di Claude dari halaman utama.
 
-## Catatan mode
-- Di hosting statis (GitHub Pages / Cloudflare Pages), aplikasi berjalan dalam **Mode demo lokal**: data disimpan di `localStorage` browser masing-masing dan tersinkron antar-tab di perangkat yang sama.
-- Sinkronisasi **live lintas perangkat** dan **login akun per-UKM sungguhan** hanya aktif di lingkungan runtime Claude Artifact; di hosting biasa, fitur tersebut turun ke mode demo per-browser. Ini normal untuk keperluan mockup/peragaan.
+## Catatan
+- Prototipe berjalan dalam **Mode demo lokal**: data disimpan di `localStorage` browser masing-masing, tersinkron antar-tab di perangkat yang sama. Sinkronisasi live lintas-perangkat dan login akun per-UKM sungguhan hanya aktif di runtime Claude Artifact.
+- Tanpa dependensi eksternal — semua file statis.
 
-## Login demo
-Pilih peran di layar awal: **Admin Program** (KATAR, pantau semua UKM) atau salah satu **UKM** (kasir).
+## Hosting
+Cocok untuk GitHub Pages atau Cloudflare Pages (output directory: `/`, tanpa build).
